@@ -115,11 +115,17 @@ This project demonstrates:
 ## 📂 Project Structure
 
 📦 MultiAPIApp
+
 ┣ 📂 ViewControllers
+
 ┣ 📂 ViewModels
+
 ┣ 📂 Models
+
 ┣ 📂 Cells
+
 ┣ 📂 Networking
+
 ┗ 📄 HomeVC.swift
 
 
